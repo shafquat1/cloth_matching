@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Streamlit App",
+      "runtimeExecutable": "/usr/local/bin/python3",
+      "runtimeArgs": ["/Users/shafy/Documents/Aeologic Projects/cloth_matching/run.py"],
+      "port": 8501
+    },
+    {
+      "name": "Ollama",
+      "runtimeExecutable": "/usr/local/bin/ollama",
+      "runtimeArgs": ["serve"],
+      "port": 11434
+    }
+  ]
+}
